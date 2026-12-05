@@ -4,7 +4,7 @@ Developed a Quantum-Driven Hierarchical Attention Network (QHAN) to detect sarca
 
 ## Input
 
-![Input Screenshot](Input data.png)
+![Input Screenshot](https://github.com/anusudhams045/Quantum-Attention-for-Multimodal-Sarcasm-and-Humor-Detection-in-Code-Mixed-Conversations/blob/276d6e4d8cd9504e2ba522112c41003b2a01452c/Input%20data.png)
 
 ## Output
 
