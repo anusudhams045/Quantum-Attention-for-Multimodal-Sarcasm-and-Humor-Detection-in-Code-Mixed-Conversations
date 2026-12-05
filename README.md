@@ -4,7 +4,7 @@ Developed a Quantum-Driven Hierarchical Attention Network (QHAN) to detect sarca
 
 ## Input
 
-![Input Screenshot](images/input.png)
+![Input Screenshot](Input data.png)
 
 ## Output
 
