@@ -42,7 +42,7 @@ The comparison highlights the performance of the proposed quantum-inspired appro
 ## Our model detecting "Detected humor!" in the recorded speech, displayed in a green box
 ![Output Screenshot](https://github.com/anusudhams045/Quantum-Attention-for-Multimodal-Sarcasm-and-Humor-Detection-in-Code-Mixed-Conversations/blob/a99dafc94818b59079e1db348b5293a40c9cc5c1/Record%20Audio.jpeg)
 
-## : Our model analyzes uploaded audio MP3 for sarcasm and humor, detecting a "Flat tone" (not sarcastic or humorous) in the provided file.
+## Our model analyzes uploaded audio MP3 for sarcasm and humor, detecting a "Flat tone" (not sarcastic or humorous) in the provided file.
 ![Output Screenshot](https://github.com/anusudhams045/Quantum-Attention-for-Multimodal-Sarcasm-and-Humor-Detection-in-Code-Mixed-Conversations/blob/a860cc2245e2cbba2b4a7df50b2f705efa4d107d/Upload%20Audio%20FIle.jpeg)
 
 ## Loss Comparison Curve 
