@@ -40,11 +40,11 @@ The comparison highlights the performance of the proposed quantum-inspired appro
 
 ## Output
 ## Our model detecting "Detected humor!" in the recorded speech, displayed in a green box
-
 ![Output Screenshot](https://github.com/anusudhams045/Quantum-Attention-for-Multimodal-Sarcasm-and-Humor-Detection-in-Code-Mixed-Conversations/blob/a99dafc94818b59079e1db348b5293a40c9cc5c1/Record%20Audio.jpeg)
 
+## Loss
 ##Loss Comparison Curve 
-![Output Screenshot](https://github.com/anusudhams045/Quantum-Attention-for-Multimodal-Sarcasm-and-Humor-Detection-in-Code-Mixed-Conversations/blob/e704a131bcf56fb3a70bea07d5a0ddc7ce0d0b93/Loss%20Comparsion%20Curve.jpeg)
+![Loss Screenshot](https://github.com/anusudhams045/Quantum-Attention-for-Multimodal-Sarcasm-and-Humor-Detection-in-Code-Mixed-Conversations/blob/e704a131bcf56fb3a70bea07d5a0ddc7ce0d0b93/Loss%20Comparsion%20Curve.jpeg)
 
 ##Model Comparision 
 ![Output Screenshot](https://github.com/anusudhams045/Quantum-Attention-for-Multimodal-Sarcasm-and-Humor-Detection-in-Code-Mixed-Conversations/blob/c4031214b117b22eb93c0317fdde10762c1ec871/Model%20Comparision.jpeg)
